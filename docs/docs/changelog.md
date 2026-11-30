@@ -2,6 +2,12 @@
 
 Here you can see the changes made with each release of the main framework and the live trading plugin:
 
+## 3.7.2 (30 November 2026)
+
+- **[FIX]** The backtest history loads quickly again when your sessions were run with Interactive Charts on. On a large history it could take over 20 seconds and use gigabytes of memory.
+- **[FIX]** Purging old backtest sessions no longer loads your whole history into memory.
+- **[IMPROVEMENT]** The backtest history page opens right away and shows that it is loading. Changing a filter while the list is loading can no longer bring back the results of the old filter, and a failed filter or search now shows an error.
+
 ## 3.7.1 (28 November 2026)
 
 - **[FIX]** Backtests on the 3.7.0 Docker image, or any install with Matplotlib 3.11, show their performance charts again instead of "Could not generate the performance charts (AttributeError: module 'matplotlib.cm' has no attribute 'get_cmap')". Thanks to LeoGold for reporting it.
