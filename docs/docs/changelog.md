@@ -2,6 +2,21 @@
 
 Here you can see the changes made with each release of the main framework and the live trading plugin:
 
+## 3.7.4 (3 December 2026)
+
+- **[FIX]** The dashboard now defaults Alpaca Stocks Margin and Margin Paper sessions to a 1× leverage cap and resets the old 5× default.
+
+## 3.7.3 (3 December 2026)
+
+- **[IMPROVEMENT]** Clarified why Jesse's ADXR can give different values from TA-Lib. Thanks to [@Jeremy891102](https://github.com/Jeremy891102) for the clarification.
+
+- **[FIX]** Portfolio value now counts unrealized profit and loss once in futures and in Jesse paper trading on margin accounts such as Alpaca Stocks Margin. Re-run futures backtests that use portfolio value to size orders, since the corrected value can change position sizes. Thanks to [@jackiectl2](https://github.com/jackiectl2) for the fix.
+- **[FIX]** Futures backtests now free up reserved margin when an entry order fills after a price gap. Thanks to [@QuantIntellect](https://github.com/QuantIntellect) for the fix.
+- **[FIX]** Lighter candle imports now find the earliest available minute, so requests for longer histories can include older candles. Thanks to [@takinanton](https://github.com/takinanton) for the fix.
+- **[FIX]** Hyperliquid candle imports now find the correct listing time for HIP-3 markets. Thanks to [@Crypt0-Gr0wth](https://github.com/Crypt0-Gr0wth) for the fix.
+- **[FIX]** Gate spot and Gate USDT futures candle imports now read market listing times correctly. Thanks to [@takinanton](https://github.com/takinanton) for the fix.
+- **[FIX]** When Jesse loses track of a running research script, its failed status is preserved after a restart. Thanks to [@zorionarrillaga](https://github.com/zorionarrillaga) for the fix.
+
 ## 3.7.2 (30 November 2026)
 
 - **[FIX]** The backtest history loads quickly again when your sessions were run with Interactive Charts on. On a large history it could take over 20 seconds and use gigabytes of memory.
