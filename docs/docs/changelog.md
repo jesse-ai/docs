@@ -2,6 +2,10 @@
 
 Here you can see the changes made with each release of the main framework and the live trading plugin:
 
+## 3.7.5 (14 December 2026)
+
+- **[FIX]** The Kaufman Efficiency Ratio indicator (`ta.er()`) now returns correct values between 0 and 1. It could return 0 for a perfectly trending price or values far above 1, so strategies that use it will give different backtest results after updating. Thanks to Pepe for reporting it and providing the fix.
+
 ## 3.7.4 (3 December 2026)
 
 - **[FIX]** The dashboard now defaults Alpaca Stocks Margin and Margin Paper sessions to a 1× leverage cap and resets the old 5× default.
