@@ -2,6 +2,10 @@
 
 Here you can see the changes made with each release of the main framework and the live trading plugin:
 
+## 3.7.6 (16 December 2026)
+
+- **[FIX]** Binance Spot live trading works again. Binance retired the endpoint Jesse used for order and balance updates, so sessions failed to start with a `JSONDecodeError`. Jesse now uses Binance's new WebSocket user data subscription, and your existing API keys keep working. Thanks to Leonardo for reporting it.
+
 ## 3.7.5 (14 December 2026)
 
 - **[FIX]** The Kaufman Efficiency Ratio indicator (`ta.er()`) now returns correct values between 0 and 1. It could return 0 for a perfectly trending price or values far above 1, so strategies that use it will give different backtest results after updating. Thanks to Pepe for reporting it and providing the fix.
