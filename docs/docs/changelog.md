@@ -2,6 +2,10 @@
 
 Here you can see the changes made with each release of the main framework and the live trading plugin:
 
+## 3.7.7 (18 December 2026)
+
+- **[FIX]** Backtests, optimizations, Monte Carlo runs and significance tests started through MCP now use the annualization and simulation model saved for their exchange, or the exchange's own defaults, like the dashboard does. They always used 365, so Sharpe and Sortino of stock and Custom Data backtests came out about 20% too high, and a saved spot simulation model for Custom Data ran as futures. Both can now also be set in `config_overrides`. Thanks to Pepe for reporting it.
+
 ## 3.7.6 (16 December 2026)
 
 - **[FIX]** Binance Spot live trading works again. Binance retired the endpoint Jesse used for order and balance updates, so sessions failed to start with a `JSONDecodeError`. Jesse now uses Binance's new WebSocket user data subscription, and your existing API keys keep working. Thanks to Leonardo for reporting it.
