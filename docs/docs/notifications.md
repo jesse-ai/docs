@@ -23,7 +23,7 @@ Now search for the username of your bot in your contacts, select it, and click o
 
 ### Find your user ID
 
-Please notice that we're talking about your user ID and NOT your username. If you don't already know your Telegram account's user ID, open the [getuserid](https://telegram.me/getuseridbot) bot, press `/start` and it'll tell you your user ID. Enter this ID in the "Chat ID" field when adding a new Telegram notification driver in the "Notification API Keys" page.
+Please notice that we're talking about your user ID and NOT your username. Your bot can tell you this ID, since you've already pressed `/start` in its chat: open `https://api.telegram.org/bot<YOUR_BOT_TOKEN>/getUpdates` in your browser, with `<YOUR_BOT_TOKEN>` replaced by the token from BotFather, and copy the number after `"chat":{"id":`. In a private chat with the bot, that number is your user ID. If the response is empty, send `/start` to your bot again and reload the page. If you'd rather not put the token in the address bar, the free [Telegram chat ID finder](https://ramizugc.com/en/telegram-chat-id) makes the same request from your browser and lists each chat with its ID. Enter this ID in the "Chat ID" field when adding a new Telegram notification driver in the "Notification API Keys" page.
 
 ## Discord
 
