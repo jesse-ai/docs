@@ -25,6 +25,8 @@ Sign in to AWS and open the [EC2 console](https://console.aws.amazon.com/ec2/). 
 
 **Always look up your exchange's API server location** in its documentation or ask its support team before choosing a region. The location of its headquarters or website is not necessarily where trading requests are handled. Choose a region close to the exchange, rather than close to you, and compare API latency from candidate regions if you want the lowest delay. Tokyo is a starting recommendation, not a guarantee for every exchange.
 
+Use these [public exchange API round-trip measurements by city](https://nocthost.com/exchange-latency) to shortlist regions, then measure the endpoint your Jesse setup uses.
+
 ### Step 2: Create an EC2 instance
 
 Click **Launch instance** and configure the following:
