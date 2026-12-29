@@ -2,6 +2,10 @@
 
 Here you can see the changes made with each release of the main framework and the live trading plugin:
 
+## 3.7.9 (29 December 2026)
+
+- **[FIX]** Importing candles now also fills the gap between your last import and the moment you started a live or paper session, for crypto markets. Before, that gap stayed in the database however often you imported. To fill a gap you already have, import once from a date before it. Thanks to Leonardo for reporting it.
+
 ## 3.7.7 (18 December 2026)
 
 - **[FIX]** Backtests, optimizations, Monte Carlo runs and significance tests started through MCP now use the annualization and simulation model saved for their exchange, or the exchange's own defaults, like the dashboard does. They always used 365, so Sharpe and Sortino of stock and Custom Data backtests came out about 20% too high, and a saved spot simulation model for Custom Data ran as futures. Both can now also be set in `config_overrides`. Thanks to Pepe for reporting it.
